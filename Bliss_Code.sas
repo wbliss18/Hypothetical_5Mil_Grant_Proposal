@@ -91,7 +91,7 @@ CONTRAST '18-34 vs. 35-64' Age 1 -1 /ESTIMATE=exp;
 
 CONTRAST 'Hispanic vs. White' Race 2 1 /ESTIMATE=exp;
 CONTRAST 'Other vs. White' Race 1 2 /ESTIMATE=exp;
-CONTRAST 'Hispanic vs. Other' Race 1 1 /ESTIMATE=exp;
+CONTRAST 'Hispanic vs. Other' Race 1 -1 /ESTIMATE=exp;
 
 CONTRAST 'High School vs. College' Education -1 1 /ESTIMATE=exp;
 CONTRAST 'Some College vs. College' Education -2 -1 /ESTIMATE=exp;
@@ -101,13 +101,13 @@ CONTRAST 'Non-Married vs. Married' Married 2 /ESTIMATE=exp;
 
 CONTRAST '29.9k- vs. 50k+' Income 2 1 /ESTIMATE=exp;
 CONTRAST '30-49.9k vs. 50k+' Income 1 2 /ESTIMATE=exp;
-CONTRAST '29.9k- vs. 30-49k' Income 0 -1 /ESTIMATE=exp;
+CONTRAST '29.9k- vs. 30-49k' Income 1 -1 /ESTIMATE=exp;
 
 CONTRAST 'Fair/Poor vs. Excellent/Good' GeneralHealth -2 /ESTIMATE=exp;
 
 CONTRAST 'Yes vs No' HeavyDrinker -2 /ESTIMATE=exp;
 
-CONTRAST 'No Plan vs. Medicaid' HealthPlan -1 0 /ESTIMATE=exp;
+CONTRAST 'No Plan vs. Medicaid' HealthPlan -1 1 /ESTIMATE=exp;
 CONTRAST 'No Plan vs. Other Plan' HealthPlan 1 2 /ESTIMATE=exp;
 CONTRAST 'Medicaid vs. Other Plan' HealthPlan 2 1 /ESTIMATE=exp;
 
@@ -139,7 +139,7 @@ Race
 
 	Hispanic vs. White		-> 2 1
 	Other vs. White			-> 1 2
-	Hispanic vs. Other		-> 1 1
+	Hispanic vs. Other		-> 1 -1
 
 Education 
 	College Graduated 1 0 
@@ -164,7 +164,7 @@ Income
 
 	29.9k- vs. 50k+			-> 2 1
 	30-49.9k vs. 50k+		-> 1 2
-	29.9k- vs. 30-49k		-> 0 -1
+	29.9k- vs. 30-49k		-> 1 -1
 
 GeneralHealth 
 	Excell/Good 1   
@@ -183,7 +183,7 @@ HealthPlan
   	No Plan 0 1 
   	Other Plans -1 -1 
 
-	No Plan vs. Medicaid	-> -1 0
+	No Plan vs. Medicaid	-> -1 1
 	No Plan vs. Other Plan	-> 1 2
 	Medicaid vs. Other Plan	-> 2 1
 */
